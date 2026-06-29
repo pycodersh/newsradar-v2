@@ -1,0 +1,19 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='192' height='192' viewBox='0 0 192 192'>
+  <rect width='192' height='192' rx='40' fill='#04050a'/>
+  <rect width='192' height='192' rx='40' fill='url(#grad)'/>
+  <defs>
+    <radialGradient id='grad' cx='30%' cy='30%' r='80%'>
+      <stop offset='0%' stop-color='#6366f1' stop-opacity='0.6'/>
+      <stop offset='60%' stop-color='#22c55e' stop-opacity='0.2'/>
+      <stop offset='100%' stop-color='#04050a' stop-opacity='0'/>
+    </radialGradient>
+  </defs>
+  <circle cx='96' cy='84' r='32' fill='none' stroke='#22c55e' stroke-width='8'/>
+  <path d='M96 52 Q96 52 96 52' stroke='#22c55e' stroke-width='8'/>
+  <line x1='78' y1='100' x2='68' y2='120' stroke='#22c55e' stroke-width='8' stroke-linecap='round'/>
+  <line x1='114' y1='100' x2='124' y2='120' stroke='#22c55e' stroke-width='8' stroke-linecap='round'/>
+  <line x1='96' y1='116' x2='96' y2='136' stroke='#22c55e' stroke-width='8' stroke-linecap='round'/>
+  <circle cx='96' cy='84' r='10' fill='#22c55e'/>
+  <circle cx='148' cy='52' r='14' fill='#22c55e'/>
+  <text x='148' y='57' text-anchor='middle' fill='#04050a' font-size='14' font-weight='900' font-family='Arial'>!</text>
+</svg>
